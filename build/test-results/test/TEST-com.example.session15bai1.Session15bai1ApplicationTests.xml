@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.session15bai1.Session15bai1ApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-06-01T07:47:35.865Z" hostname="LAPTOP-64TSQMG3" time="2.917">
+  <properties/>
+  <testcase name="contextLoads()" classname="com.example.session15bai1.Session15bai1ApplicationTests" time="0.71"/>
+  <system-out><![CDATA[14:47:36.037 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.session15bai1.Session15bai1ApplicationTests]: Session15bai1ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+14:47:36.124 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.session15bai1.Session15bai1Application for test class com.example.session15bai1.Session15bai1ApplicationTests
+14:47:36.197 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.session15bai1.Session15bai1ApplicationTests]: Session15bai1ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+14:47:36.198 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.session15bai1.Session15bai1Application for test class com.example.session15bai1.Session15bai1ApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-06-01T14:47:36.506+07:00  INFO 26756 --- [session15bai1] [    Test worker] c.e.s.Session15bai1ApplicationTests      : Starting Session15bai1ApplicationTests using Java 17.0.18 with PID 26756 (started by Quyet in E:\JavaWebService\session15bai1)
+2026-06-01T14:47:36.507+07:00  INFO 26756 --- [session15bai1] [    Test worker] c.e.s.Session15bai1ApplicationTests      : No active profile set, falling back to 1 default profile: "default"
+2026-06-01T14:47:37.468+07:00  INFO 26756 --- [session15bai1] [    Test worker] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-06-01T14:47:38.054+07:00  INFO 26756 --- [session15bai1] [    Test worker] c.e.s.Session15bai1ApplicationTests      : Started Session15bai1ApplicationTests in 1.788 seconds (process running for 2.936)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
